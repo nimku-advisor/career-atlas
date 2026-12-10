@@ -1,0 +1,2470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimish K Unnikrishnan | Executive Support, Client Advisory &amp; People Operations Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-page: #0b1019;
+            --bg-surface: #111827;
+            --bg-card: #172133;
+            --bg-card-hover: #1e2b42;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --border-warm: rgba(245, 158, 11, 0.35);
+            --text-heading: #f8fafc;
+            --text-body: #94a3b8;
+            --text-light: #cbd5e1;
+            --text-muted: #64748b;
+            --accent-amber: #f59e0b;
+            --accent-gold: #fbbf24;
+            --accent-emerald: #10b981;
+            --accent-sky: #38bdf8;
+            --radius-lg: 16px;
+            --radius-md: 10px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-body);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Top Sticky Navigation */
+        .top-nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(11, 16, 25, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 14px 0;
+        }
+
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--text-heading);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            background: rgba(16, 185, 129, 0.12);
+            color: var(--accent-emerald);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            background: var(--accent-emerald);
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--accent-amber);
+            color: #0b1019;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background: #d97706;
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-heading);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-card);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Hero Header */
+        .hero {
+            padding: 56px 0 36px;
+        }
+
+        .eyebrow {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--accent-amber);
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .hero-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--text-heading);
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.22rem;
+            color: var(--text-light);
+            font-weight: 500;
+            margin-bottom: 22px;
+        }
+
+        .hero-story {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            max-width: 880px;
+            line-height: 1.75;
+            margin-bottom: 30px;
+        }
+
+        /* Contact & Meta Strip */
+        .meta-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 16px 22px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            margin-bottom: 48px;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.88rem;
+            color: var(--text-body);
+        }
+
+        .meta-item strong {
+            color: var(--text-heading);
+        }
+
+        .meta-item a {
+            color: var(--accent-gold);
+            text-decoration: none;
+        }
+
+        .meta-item a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section Structural Styling */
+        section {
+            margin-bottom: 56px;
+        }
+
+        .section-header {
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border-subtle);
+            padding-bottom: 12px;
+        }
+
+        .section-tag {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            color: var(--accent-amber);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .section-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            letter-spacing: -0.3px;
+        }
+
+        /* Metrics Bar */
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+
+        .metric-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 24px 20px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .metric-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--border-warm);
+        }
+
+        .metric-number {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.3rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            margin-bottom: 4px;
+            display: flex;
+            align-items: baseline;
+            gap: 2px;
+        }
+
+        .metric-number span {
+            color: var(--accent-amber);
+        }
+
+        .metric-label {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 6px;
+        }
+
+        .metric-desc {
+            font-size: 0.82rem;
+            color: var(--text-body);
+            line-height: 1.45;
+        }
+
+        /* How I Work Principles */
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .principle-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 24px;
+        }
+
+        .principle-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .principle-title span {
+            color: var(--accent-amber);
+        }
+
+        .principle-body {
+            font-size: 0.92rem;
+            color: var(--text-body);
+            line-height: 1.6;
+        }
+
+        /* Work Experience */
+        .experience-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .exp-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 30px;
+            transition: border-color 0.2s ease;
+        }
+
+        .exp-box:hover {
+            border-color: rgba(255, 255, 255, 0.16);
+        }
+
+        .exp-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .exp-role-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-heading);
+        }
+
+        .exp-organization {
+            color: var(--accent-amber);
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-top: 2px;
+        }
+
+        .exp-badge-date {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            background: rgba(255, 255, 255, 0.05);
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        .exp-summary {
+            font-size: 0.96rem;
+            color: var(--text-body);
+            line-height: 1.65;
+            margin-bottom: 16px;
+        }
+
+        .exp-bullets {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+        }
+
+        .exp-bullets li {
+            position: relative;
+            padding-left: 22px;
+            font-size: 0.92rem;
+            color: #e2e8f0;
+            line-height: 1.55;
+        }
+
+        .exp-bullets li::before {
+            content: '•';
+            position: absolute;
+            left: 6px;
+            color: var(--accent-amber);
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+
+        /* Practical Case Studies */
+        .cases-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+        }
+
+        .case-item {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .case-tag {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--accent-amber);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .case-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .case-text {
+            font-size: 0.88rem;
+            color: var(--text-body);
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+
+        .case-win {
+            background: rgba(16, 185, 129, 0.08);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 0.84rem;
+            color: #d1fae5;
+            line-height: 1.45;
+        }
+
+        .case-win strong {
+            color: #ffffff;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        /* Tools & Environment */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .tool-category {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 24px;
+        }
+
+        .tool-category h4 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            margin-bottom: 14px;
+        }
+
+        .pill-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .pill {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            color: #f1f5f9;
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            font-weight: 500;
+        }
+
+        /* Education */
+        .edu-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .edu-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 24px;
+        }
+
+        .edu-degree {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            margin-bottom: 4px;
+        }
+
+        .edu-inst {
+            color: var(--accent-amber);
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .edu-detail {
+            font-size: 0.86rem;
+            color: var(--text-body);
+            line-height: 1.5;
+        }
+
+        /* Portfolio Artifacts */
+        .artifacts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+        }
+
+        .artifact-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .artifact-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent-amber);
+            background: var(--bg-card);
+        }
+
+        .artifact-type {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            color: var(--accent-amber);
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .artifact-name {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            margin-bottom: 4px;
+        }
+
+        .artifact-link {
+            font-size: 0.78rem;
+            color: var(--accent-sky);
+            word-break: break-all;
+        }
+
+        /* Contact CTA */
+        .cta-section {
+            background: linear-gradient(135deg, #172133 0%, #0e1624 100%);
+            border: 1px solid var(--border-warm);
+            border-radius: var(--radius-lg);
+            padding: 36px;
+            margin-bottom: 60px;
+        }
+
+        .cta-section h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            margin-bottom: 12px;
+        }
+
+        .cta-section p {
+            color: var(--text-body);
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            align-items: center;
+        }
+
+        footer {
+            border-top: 1px solid var(--border-subtle);
+            padding: 28px 0 44px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        
+            .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+            .principles-grid { grid-template-columns: 1fr; }
+            .cases-grid { grid-template-columns: 1fr; }
+            .tools-grid { grid-template-columns: 1fr; }
+            .edu-container { grid-template-columns: 1fr; }
+            .artifacts-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        
+            .metrics-grid { grid-template-columns: 1fr; }
+            .artifacts-grid { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+        }
+    
+        /* Smooth scrolling and overflow prevention */
+        html, body {
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        /* Top Nav Responsive Styles */
+        .top-nav {
+            padding: 16px 0;
+            background: rgba(11, 16, 25, 0.95);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .nav-inner-custom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .nav-brand-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .nav-actions-grid {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .nav-btn {
+            padding: 8px 13px;
+            font-size: 0.82rem;
+            min-height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+
+        /* Hero 2-column layout with Video Tile */
+        .hero {
+            padding: 40px 0 24px;
+        }
+        .hero-layout {
+            display: grid;
+            grid-template-columns: 1fr 340px;
+            gap: 40px;
+            align-items: start;
+        }
+        .hero-content {
+            flex: 1;
+        }
+        .hero-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            line-height: 1.15;
+            color: var(--text-heading);
+            margin-bottom: 16px;
+            font-family: 'Space Grotesk', sans-serif;
+            word-break: break-word;
+        }
+        .hero-subtitle {
+            font-size: 1.2rem;
+            line-height: 1.5;
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+        .hero-story {
+            font-size: 0.98rem;
+            line-height: 1.7;
+            color: var(--text-body);
+            margin-bottom: 24px;
+        }
+
+        /* Video Tile */
+        .video-tile-wrapper {
+            width: 100%;
+        }
+        .video-tile-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-warm);
+            border-radius: var(--radius-lg);
+            padding: 14px;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+        .video-tile-container {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 9/15;
+            max-height: 480px;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #000;
+        }
+        .video-tile-container video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .video-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(6px);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            letter-spacing: 0.5px;
+            z-index: 5;
+            pointer-events: none;
+        }
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #ef4444;
+            animation: pulseDot 1.8s infinite;
+        }
+        @keyframes pulseDot {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            50% { transform: scale(1.25); opacity: 1; }
+            100% { transform: scale(0.95); opacity: 0.7; }
+        }
+        .video-tile-footer {
+            margin-top: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .video-tile-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            margin-bottom: 2px;
+        }
+        .video-tile-desc {
+            font-size: 0.8rem;
+            color: var(--text-body);
+            line-height: 1.4;
+        }
+        .video-tile-actions {
+            display: flex;
+            gap: 8px;
+            margin-top: 4px;
+        }
+        .video-ext-link {
+            flex: 1;
+            padding: 10px 14px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-warm);
+            border-radius: var(--radius-md);
+            color: var(--accent-gold);
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            min-height: 42px;
+            transition: all 0.2s ease;
+        }
+        .video-ext-link:hover {
+            background: var(--bg-card-hover);
+            border-color: var(--accent-amber);
+            color: #fff;
+            transform: translateY(-1px);
+        }
+
+        /* Hero Meta Box */
+        .meta-box-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 16px 20px;
+            margin-bottom: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 0.88rem;
+            word-break: break-word;
+        }
+        .hero-cta-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .hero-cta-btn {
+            min-height: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 11px 20px;
+            font-size: 0.9rem;
+            text-decoration: none;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        /* Operations Engine Section */
+        .ops-showcase {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-warm);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            margin: 40px 0;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+        }
+        .ops-header {
+            margin-bottom: 24px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .ops-title-group h3 {
+            font-size: 1.6rem;
+            color: var(--text-heading);
+            margin: 0 0 8px 0;
+            font-family: 'Space Grotesk', sans-serif;
+            word-break: break-word;
+        }
+        .ops-title-group p {
+            color: var(--text-body);
+            margin: 0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .ops-badge-source {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            color: var(--accent-amber);
+            background: rgba(245, 158, 11, 0.1);
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .download-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+            margin: 24px 0;
+        }
+        .download-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 18px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            text-decoration: none;
+            color: var(--text-heading);
+            min-height: 72px;
+            transition: all 0.2s ease;
+            word-break: break-word;
+        }
+        .download-card:hover {
+            border-color: var(--accent-amber);
+            background: var(--bg-card-hover);
+            transform: translateY(-2px);
+            color: var(--accent-gold);
+        }
+        .download-card .icon-col {
+            font-size: 2rem;
+            margin-right: 14px;
+            flex-shrink: 0;
+        }
+        .download-card .meta-col {
+            flex: 1;
+        }
+        .download-card .file-title {
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 3px;
+        }
+        .download-card .file-sub {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .download-card .action-icon {
+            font-size: 0.9rem;
+            color: var(--accent-amber);
+            padding-left: 10px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        /* Tabs styling */
+        .ops-tabs-nav {
+            display: flex;
+            gap: 8px;
+            border-bottom: 1px solid var(--border-subtle);
+            margin-bottom: 24px;
+            overflow-x: auto;
+            padding-bottom: 6px;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: thin;
+        }
+        .ops-tab-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 10px 18px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.92rem;
+            font-weight: 600;
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+            min-height: 44px;
+            flex-shrink: 0;
+        }
+        .ops-tab-btn:hover {
+            color: var(--text-heading);
+        }
+        .ops-tab-btn.active {
+            color: var(--accent-gold);
+            border-bottom-color: var(--accent-amber);
+            background: rgba(245, 158, 11, 0.05);
+            border-radius: 6px 6px 0 0;
+        }
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* KPI stats */
+        .kpi-strip {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .kpi-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 12px 14px;
+            text-align: center;
+        }
+        .kpi-num {
+            font-size: 1.5rem;
+            font-weight: 800;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .kpi-label {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 2px;
+        }
+
+        /* Table styling & mobile swipe hint */
+        .table-responsive {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .mobile-scroll-hint {
+            display: none;
+            font-size: 0.75rem;
+            color: var(--accent-amber);
+            font-family: 'JetBrains Mono', monospace;
+            padding: 6px 12px;
+            background: rgba(245, 158, 11, 0.08);
+            border-bottom: 1px solid var(--border-subtle);
+            text-align: center;
+        }
+        .data-tbl {
+            width: 100%;
+            min-width: 650px;
+            border-collapse: collapse;
+            font-size: 0.85rem;
+            text-align: left;
+        }
+        .data-tbl th {
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--text-heading);
+            padding: 12px 14px;
+            font-weight: 600;
+            border-bottom: 1px solid var(--border-subtle);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+        .data-tbl td {
+            padding: 12px 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+            color: var(--text-light);
+            vertical-align: middle;
+        }
+        .data-tbl tr:hover td {
+            background: rgba(245, 158, 11, 0.04);
+        }
+
+        /* Status tags */
+        .status-badge-custom {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            font-family: 'JetBrains Mono', monospace;
+            white-space: nowrap;
+        }
+        .badge-red {
+            background: rgba(239, 68, 68, 0.15);
+            color: #ef4444;
+            border: 1px solid rgba(239, 68, 68, 0.4);
+        }
+        .badge-amber {
+            background: rgba(245, 158, 11, 0.15);
+            color: #f59e0b;
+            border: 1px solid rgba(245, 158, 11, 0.4);
+        }
+        .badge-green {
+            background: rgba(16, 185, 129, 0.15);
+            color: #10b981;
+            border: 1px solid rgba(16, 185, 129, 0.4);
+        }
+        .badge-due {
+            background: rgba(239, 68, 68, 0.2);
+            color: #f87171;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 4px;
+            white-space: nowrap;
+            animation: pulse 2s infinite;
+        }
+
+        /* Filter Pills */
+        .filter-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .filter-pills {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .filter-pill {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-muted);
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            min-height: 38px;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+        .filter-pill:hover {
+            color: var(--text-heading);
+            border-color: var(--border-warm);
+        }
+        .filter-pill.active {
+            background: var(--accent-amber);
+            color: #0b1019;
+            border-color: var(--accent-amber);
+            font-weight: 700;
+        }
+
+        /* Case study card */
+        .case-callout {
+            background: rgba(239, 68, 68, 0.06);
+            border: 1px solid rgba(239, 68, 68, 0.25);
+            border-left: 4px solid #ef4444;
+            border-radius: var(--radius-md);
+            padding: 18px 20px;
+            margin-bottom: 24px;
+        }
+        .case-callout h4 {
+            color: #f87171;
+            margin: 0 0 8px 0;
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            word-break: break-word;
+        }
+        .case-callout p {
+            margin: 0 0 10px 0;
+            color: var(--text-light);
+            font-size: 0.88rem;
+            line-height: 1.5;
+        }
+
+        /* Step cards */
+        .ladder-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+            margin-top: 14px;
+        }
+        .ladder-step {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 14px;
+        }
+        .ladder-step-num {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            color: var(--accent-amber);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .ladder-step-title {
+            font-weight: 700;
+            font-size: 0.88rem;
+            color: var(--text-heading);
+            margin-bottom: 4px;
+        }
+        .ladder-step-desc {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        /* Email preview frame */
+        .email-mockup {
+            background: #0f172a;
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            margin-top: 16px;
+            word-break: break-word;
+        }
+        .email-header-row {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .email-body {
+            font-size: 0.88rem;
+            line-height: 1.6;
+            color: var(--text-light);
+        }
+        .email-body strong {
+            color: var(--accent-gold);
+        }
+
+        /* ========================================================
+           MOBILE RESPONSIVENESS OVERRIDES (Tablets & Phones)
+           ======================================================== */
+        @media (max-width: 900px) {
+            .hero-layout {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            .video-tile-wrapper {
+                max-width: 360px;
+                margin: 0 auto;
+            }
+            .metrics-grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+            .artifacts-grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .container {
+                padding: 0 16px !important;
+            }
+            .top-nav {
+                padding: 12px 0;
+            }
+            .nav-inner-custom {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 10px;
+            }
+            .nav-brand-group {
+                justify-content: space-between;
+                width: 100%;
+            }
+            .nav-brand-group .brand-title {
+                font-size: 0.95rem;
+            }
+            .nav-actions-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 6px;
+                width: 100%;
+            }
+            .nav-btn {
+                width: 100%;
+                text-align: center;
+                padding: 8px 10px;
+                font-size: 0.78rem;
+                min-height: 40px;
+            }
+
+            .hero {
+                padding: 24px 0 16px;
+            }
+            .hero-title {
+                font-size: 1.85rem;
+                line-height: 1.2;
+                margin-bottom: 12px;
+            }
+            .hero-subtitle {
+                font-size: 1.05rem;
+                line-height: 1.45;
+                margin-bottom: 16px;
+            }
+            .hero-story {
+                font-size: 0.9rem;
+                line-height: 1.6;
+                margin-bottom: 20px;
+            }
+            .video-tile-wrapper {
+                max-width: 300px;
+                margin: 10px auto 20px;
+            }
+            .meta-box-card {
+                padding: 14px 16px;
+                font-size: 0.82rem;
+            }
+            .hero-cta-group {
+                flex-direction: column;
+                width: 100%;
+            }
+            .hero-cta-btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .metrics-grid {
+                grid-template-columns: 1fr !important;
+                gap: 12px !important;
+            }
+
+            .ops-showcase {
+                padding: 20px 14px;
+                margin: 28px 0;
+            }
+            .ops-title-group h3 {
+                font-size: 1.3rem;
+            }
+            .download-cards-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+                margin: 16px 0;
+            }
+            .download-card {
+                padding: 14px 16px;
+            }
+            .download-card .file-title {
+                font-size: 0.88rem;
+            }
+            .download-card .icon-col {
+                font-size: 1.6rem;
+                margin-right: 10px;
+            }
+
+            .kpi-strip {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+            .kpi-num {
+                font-size: 1.3rem;
+            }
+            .kpi-label {
+                font-size: 0.68rem;
+            }
+
+            .filter-toolbar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+            .filter-pills {
+                width: 100%;
+                overflow-x: auto;
+                padding-bottom: 4px;
+                -webkit-overflow-scrolling: touch;
+                flex-wrap: nowrap;
+            }
+            .filter-pill {
+                padding: 6px 12px;
+                font-size: 0.74rem;
+                min-height: 36px;
+                flex-shrink: 0;
+            }
+
+            .mobile-scroll-hint {
+                display: block;
+            }
+
+            .case-callout {
+                padding: 14px 16px;
+            }
+            .case-callout h4 {
+                font-size: 0.95rem;
+            }
+            .case-callout p {
+                font-size: 0.82rem;
+            }
+            .ladder-grid {
+                grid-template-columns: 1fr;
+            }
+            .email-mockup {
+                padding: 16px 14px;
+            }
+
+            .artifacts-grid {
+                grid-template-columns: 1fr !important;
+            }
+            .cta-section {
+                padding: 28px 16px !important;
+            }
+            .cta-buttons {
+                flex-direction: column !important;
+                width: 100%;
+            }
+            .cta-buttons a {
+                width: 100%;
+                text-align: center;
+                box-sizing: border-box;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+            <nav class="top-nav">
+        <div class="container nav-inner-custom">
+            <div class="nav-brand-group">
+                <div class="brand-title" style="font-weight: 700; color: var(--text-heading);">
+                    Nimish K Unnikrishnan
+                </div>
+                <span class="status-badge" style="font-size: 0.75rem; background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald); padding: 3px 8px; border-radius: 12px; border: 1px solid rgba(16, 185, 129, 0.3); white-space: nowrap;">
+                    <span class="status-dot"></span> Kochi, Keralam &bull; Available within 1 Week &bull; Full-time Remote
+                </span>
+            </div>
+            <div class="nav-actions-grid">
+                <a href="https://www.linkedin.com/in/nimishunnikrishnan/" target="_blank" class="nav-btn btn-secondary" style="border-color: rgba(245, 158, 11, 0.35);">
+                    💼 LinkedIn
+                </a>
+                <a href="https://youtube.com/shorts/XPBhHJYZe7s" target="_blank" class="nav-btn btn-secondary" style="border-color: rgba(245, 158, 11, 0.35);">
+                    ▶ Video Intro
+                </a>
+                <a href="mailto:krishnannimish@gmail.com" class="nav-btn btn-primary">
+                    ✉️ Say Hello
+                </a>
+                <a href="/Nimish-K-Unnikrishnan-Resume.pdf" download="Nimish-K-Unnikrishnan-Resume.pdf" target="_blank" class="nav-btn btn-secondary">
+                    📄 Save ATS Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Header -->
+                        <header class="hero">
+            <div class="hero-layout">
+                <div class="hero-content">
+                    <span class="eyebrow">Executive Support &bull; Client Advisory &bull; Recruitment Operations &bull; AI Workflows</span>
+                    <h1 class="hero-title">Nimish K Unnikrishnan</h1>
+                    <div class="hero-subtitle">Executive Support, Client Advisory &amp; People Operations Specialist</div>
+                    
+                    <p class="hero-story">
+                        I bring together formal HR credentials from <strong>TISS Mumbai</strong>, an engineer’s eye for systematic workflows, and over a decade of cross-functional experience across client advisory at <strong>LegalStanley</strong>, AI implementation at <strong>Ardwell Advisory</strong>, and recruitment operations at a 600-employee engineering consultancy (onboarding ~60 technical professionals, cutting cycle times by 40%). From managing enterprise client relationships and ERP pipelines to architecting academy launch funnels for Rays 3D, I build calm, dependable operational engines that let leadership focus on growth.
+                    </p>
+
+                    <div class="meta-box-card">
+                        <div>📍 <strong>Kochi, Keralam, India</strong> | IST (UTC+5:30) &bull; <strong>Full-time Remote</strong> (Mon–Fri, 11:00 AM–7:00 PM GST / Open to Global &amp; US Timezones)</div>
+                        <div>⚡ <strong>Availability:</strong> Ready to start within one week of offer acceptance</div>
+                        <div>💼 LinkedIn: <a href="https://www.linkedin.com/in/nimishunnikrishnan/" target="_blank" style="color: var(--accent-gold); text-decoration: none;"><strong>linkedin.com/in/nimishunnikrishnan &nearr;</strong></a></div>
+                        <div>✉️ Email: <a href="mailto:krishnannimish@gmail.com" style="color: inherit; text-decoration: underline;">krishnannimish@gmail.com</a> &nbsp;|&nbsp; 📞 Phone: <a href="tel:+917559055975" style="color: inherit; text-decoration: none;"><strong>+91-7559055975</strong></a></div>
+                        <div>🗣️ Languages: <strong>English (Fluent, C2 EF SET 80/100)</strong> &bull; <strong>Malayalam (Native)</strong> &bull; <strong>Hindi (Working proficiency)</strong></div>
+                        <div>🤖 Certifications: <strong>IBM Certified in Generative AI for HR Professionals</strong></div>
+                    </div>
+
+                    <div class="hero-cta-group">
+                        <a href="#featured-ops" class="hero-cta-btn btn-primary">🚀 Explore Operations Engine</a>
+                        <a href="/Nimish-K-Unnikrishnan-Resume.pdf" download="Nimish-K-Unnikrishnan-Resume.pdf" target="_blank" class="hero-cta-btn btn-secondary" style="border-color: rgba(245, 158, 11, 0.45); color: var(--accent-gold);">📄 Download ATS Resume (PDF)</a>
+                        <a href="https://www.linkedin.com/in/nimishunnikrishnan/" target="_blank" class="hero-cta-btn btn-secondary">💼 Connect on LinkedIn</a>
+                        <a href="mailto:krishnannimish@gmail.com" class="hero-cta-btn btn-secondary">✉️ Get in Touch</a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Playing Video Intro Tile -->
+                <div class="video-tile-wrapper">
+                    <div class="video-tile-card">
+                        <div class="video-tile-container">
+                            <video controls autoplay muted loop playsinline poster="/intro-poster.jpg">
+                                <source src="/intro-video.mp4" type="video/mp4">
+                                Your browser does not support HTML5 video.
+                            </video>
+                            <div class="video-badge">
+                                <span class="pulse-dot"></span> 60s Pitch Video
+                            </div>
+                        </div>
+                        <div class="video-tile-footer">
+                            <div class="video-tile-title">Meet Nimish (Video Intro)</div>
+                            <div class="video-tile-desc">
+                                Watch my 60s pitch on why I build high-touch, dependable People Operations &amp; Executive Support systems.
+                            </div>
+                            <div class="video-tile-actions">
+                                <a href="https://youtube.com/shorts/XPBhHJYZe7s" target="_blank" class="video-ext-link">
+                                    ▶ Watch on YouTube Shorts &nearr;
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Section 1: Impact at a Glance -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Key Results</span>
+                <h2 class="section-title">Impact at a Glance</h2>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-number">40<span>%</span></div>
+                    <div class="metric-label">Faster Onboarding</div>
+                    <div class="metric-desc">Rebuilt new-hire workflows with 3-day IT pre-provisioning and color-coded tracking across 50+ hires with zero errors (Shah Technical).</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">60<span>+</span></div>
+                    <div class="metric-label">Engineering Hires Sourced</div>
+                    <div class="metric-desc">Personally sourced, screened, and onboarded ~60 engineering professionals for AMRUT national infrastructure projects.</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">100<span>%</span></div>
+                    <div class="metric-label">Interview Attendance</div>
+                    <div class="metric-desc">Handled scheduling, briefing packages, and technical logistics across 18 executive video interviews without a single cancellation (Ceomitra).</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">Client<span>Adv</span></div>
+                    <div class="metric-label">Client Advisory &amp; ERP</div>
+                    <div class="metric-desc">Manage client research, ERP pipeline updates, billing quotes, and marketing agency coordination at LegalStanley.</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">4<span>Avatars</span></div>
+                    <div class="metric-label">Academy Launch Funnel</div>
+                    <div class="metric-desc">Architected 0-to-1 student acquisition blueprint across 13 TOFU/MOFU/BOFU campaigns for global stereo 3D studio (Rays 3D).</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">AI<span>Ops</span></div>
+                    <div class="metric-label">AI-Augmented Workflows</div>
+                    <div class="metric-desc">IBM-certified in GenAI for HR; driving automated prospect research, prompt frameworks, and operational documentation (Ardwell).</div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- FEATURED WORK: Northwind Operations Engine & Tracker Artifacts -->
+        <section id="featured-ops" class="ops-showcase">
+            <div class="ops-header">
+                <div class="ops-title-group">
+                    <span class="ops-badge-source">FEATURED OPERATIONAL ENGINE &bull; ATTACHED WORK ARTIFACTS</span>
+                    <h3>Northwind Labs People Ops Engine &amp; Live Tracker</h3>
+                    <p>Interactive demonstration incorporating the multi-cohort onboarding SOP package, SLA escalation framework, and live spreadsheet model.</p>
+                </div>
+            </div>
+
+            <!-- Downloadable Artifacts Cards -->
+            <div class="download-cards-grid">
+                <a href="/People-Operations-Sample-Pack-Fictional-Data.docx" download="People-Operations-Sample-Pack-Fictional-Data.docx" target="_blank" class="download-card">
+                    <div style="display: flex; align-items: center;">
+                        <span class="icon-col">📄</span>
+                        <div class="meta-col">
+                            <div class="file-title">People Operations Sample Pack</div>
+                            <div class="file-sub">Word Document (.docx) &bull; 9 Full Sections &bull; SOP-PO-001</div>
+                        </div>
+                    </div>
+                    <span class="action-icon">&darr; Download</span>
+                </a>
+
+                <a href="/Northwind_Joiner_Leaver_Tracker.xlsx" download="Northwind_Joiner_Leaver_Tracker.xlsx" target="_blank" class="download-card">
+                    <div style="display: flex; align-items: center;">
+                        <span class="icon-col">📊</span>
+                        <div class="meta-col">
+                            <div class="file-title">Joiner / Leaver Tracker Workbook</div>
+                            <div class="file-sub">Excel Spreadsheet (.xlsx) &bull; Live Formulas &bull; RAG Status</div>
+                        </div>
+                    </div>
+                    <span class="action-icon">&darr; Download</span>
+                </a>
+            </div>
+
+            <!-- Tabs Navigation -->
+            <div class="ops-tabs-nav" role="tablist">
+                <button class="ops-tab-btn active" role="tab" aria-selected="true" onclick="switchOpsTab('tab-tracker', this)">
+                    📊 Live Joiner / Leaver Tracker
+                </button>
+                <button class="ops-tab-btn" role="tab" aria-selected="false" onclick="switchOpsTab('tab-checklist', this)">
+                    📋 Meera Nair Pre-Boarding Checklist (18 Steps)
+                </button>
+                <button class="ops-tab-btn" role="tab" aria-selected="false" onclick="switchOpsTab('tab-cohort', this)">
+                    🌍 4-Country Cohort &amp; Escalation Ladder
+                </button>
+                <button class="ops-tab-btn" role="tab" aria-selected="false" onclick="switchOpsTab('tab-sop-email', this)">
+                    ✉️ SOP-PO-001 &amp; Dual-Clock Welcome Email
+                </button>
+            </div>
+
+            <!-- TAB 1: Live Tracker -->
+            <div id="tab-tracker" class="tab-content active" role="tabpanel">
+                <div class="kpi-strip">
+                    <div class="kpi-card">
+                        <div class="kpi-num" style="color: var(--text-heading);">7</div>
+                        <div class="kpi-label">Active Records</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-num" style="color: #ef4444;">1</div>
+                        <div class="kpi-label">🔴 Red Status</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-num" style="color: #f59e0b;">3</div>
+                        <div class="kpi-label">🟡 Amber Status</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-num" style="color: #10b981;">3</div>
+                        <div class="kpi-label">🟢 Green Status</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-num" style="color: #f87171;">2</div>
+                        <div class="kpi-label">⚠️ Action Due</div>
+                    </div>
+                </div>
+
+                <div class="filter-toolbar">
+                    <div class="filter-pills">
+                        <button class="filter-pill active" onclick="filterTrackerRows('all', this)">All (7)</button>
+                        <button class="filter-pill" onclick="filterTrackerRows('attention', this)">🔴 Needs Attention (1)</button>
+                        <button class="filter-pill" onclick="filterTrackerRows('due', this)">⚠️ Due Today (2)</button>
+                        <button class="filter-pill" onclick="filterTrackerRows('joiner', this)">Joiners (5)</button>
+                        <button class="filter-pill" onclick="filterTrackerRows('leaver', this)">Leavers (2)</button>
+                    </div>
+                    <div style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                        Formula: NETWORKDAYS(TODAY(), TargetDate)
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <div class="mobile-scroll-hint">&larr; Swipe sideways to view full tracker columns &rarr;</div>
+                    <table class="data-tbl">
+                        <thead>
+                            <tr>
+                                <th>Emp ID</th>
+                                <th>Name</th>
+                                <th>Role</th>
+                                <th>Department</th>
+                                <th>Location</th>
+                                <th>Status</th>
+                                <th>RAG</th>
+                                <th>Days Left</th>
+                                <th>Action Due?</th>
+                                <th>Notes / Blocker</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tracker-body">
+                            <tr data-type="joiner" data-rag="green" data-due="ok">
+                                <td style="font-family: 'JetBrains Mono', monospace;">NW-0142</td>
+                                <td><strong>Meera Nair</strong></td>
+                                <td>Senior Frontend Engineer</td>
+                                <td>Engineering</td>
+                                <td>India (Remote)</td>
+                                <td>Pre-boarding</td>
+                                <td><span class="status-badge-custom badge-green">GREEN</span></td>
+                                <td style="font-family: 'JetBrains Mono', monospace;">7</td>
+                                <td>-</td>
+                                <td>Laptop dispatched via Blue Dart, signed offer received</td>
+                            </tr>
+                            <tr data-type="joiner" data-rag="red" data-due="due">
+                                <td style="font-family: 'JetBrains Mono', monospace;">NW-0143</td>
+                                <td><strong>Lucas Silva</strong></td>
+                                <td>Data Analyst</td>
+                                <td>Analytics</td>
+                                <td>Brazil (Remote)</td>
+                                <td>Pre-boarding</td>
+                                <td><span class="status-badge-custom badge-red">RED</span></td>
+                                <td style="font-family: 'JetBrains Mono', monospace;">2</td>
+                                <td><span class="badge-due">DUE TODAY</span></td>
+                                <td style="color: #f87171;">Customs clearance delay on MacBook; vendor escalated to T-15 SLA</td>
+                            </tr>
+                            <tr data-type="joiner" data-rag="green" data-due="ok">
+                                <td style="font-family: 'JetBrains Mono', monospace;">NW-0144</td>
+                                <td><strong>Ananya Sharma</strong></td>
+                                <td>Product Designer</td>
+                                <td>Design</td>
+                                <td>India (Remote)</td>
+                                <td>Pre-boarding</td>
+                                <td><span class="status-badge-custom badge-green">GREEN</span></td>
+                                <td style="font-family: 'JetBrains Mono', monospace;">14</td>
+                                <td>-</td>
+                                <td>Figma license provisioned; buddy (Rohan K.) assigned</td>
+                            </tr>
+                            <tr data-type="joiner" data-rag="amber" data-due="ok">
+                                <td style="font-family: 'JetBrains Mono', monospace;">NW-0145</td>
+                                <td><strong>Stefan Weber</strong></td>
+                                <td>DevOps Engineer</td>
+                                <td>Infrastructure</td>
+                                <td>Germany (Remote)</td>
+                                <td>Pre-boarding</td>
+                                <td><span class="status-badge-custom badge-amber">AMBER</span></td>
+                                <td style="font-family: 'JetBrains Mono', monospace;">5</td>
+                                <td>-</td>
+                                <td>Awaiting signed GDPR data consent form (sent 18-Oct)</td>
+                            </tr>
+                            <tr data-type="joiner" data-rag="green" data-due="ok">
+                                <td style="font-family: 'JetBrains Mono', monospace;">NW-0146</td>
+                                <td><strong>David O'Connor</strong></td>
+                                <td>Engineering Manager</td>
+                                <td>Engineering</td>
+                                <td>US (Remote)</td>
+                                <td>Offer Accepted</td>
+                                <td><span class="status-badge-custom badge-green">GREEN</span></td>
+                                <td style="font-family: 'JetBrains Mono', monospace;">21</td>
+                                <td>-</td>
+                                <td>Background check clear; Welcome pack queue initialized</td>
+                            </tr>
+                            <tr data-type="leaver" data-rag="amber" data-due="due">
+                                <td style="font-family: 'JetBrains Mono', monospace;">NW-0089</td>
+                                <td><strong>Priya Patel</strong></td>
+                                <td>Backend Engineer</td>
+                                <td>Engineering</td>
+                                <td>India (Remote)</td>
+                                <td>Offboarding</td>
+                                <td><span class="status-badge-custom badge-amber">AMBER</span></td>
+                                <td style="font-family: 'JetBrains Mono', monospace;">3</td>
+                                <td><span class="badge-due">DUE TODAY</span></td>
+                                <td>Exit interview scheduled; access revocation script staged for 17:00 IST</td>
+                            </tr>
+                            <tr data-type="leaver" data-rag="amber" data-due="ok">
+                                <td style="font-family: 'JetBrains Mono', monospace;">NW-0064</td>
+                                <td><strong>Marcus Vance</strong></td>
+                                <td>Account Executive</td>
+                                <td>Sales</td>
+                                <td>US (Remote)</td>
+                                <td>Offboarding</td>
+                                <td><span class="status-badge-custom badge-amber">AMBER</span></td>
+                                <td style="font-family: 'JetBrains Mono', monospace;">8</td>
+                                <td>-</td>
+                                <td>Salesforce pipeline re-assigned; laptop return box delivered</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 2: Meera Nair Pre-Boarding Checklist -->
+            <div id="tab-checklist" class="tab-content" role="tabpanel">
+                <div style="margin-bottom: 20px; background: var(--bg-card); padding: 18px; border-radius: var(--radius-md); border: 1px solid var(--border-subtle);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 8px;">
+                        <div>
+                            <strong style="color: var(--text-heading); font-size: 1.05rem;">Meera Nair (Senior Frontend Engineer)</strong>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">Start Date: November 3, 2026 &bull; India Remote Cohort</div>
+                        </div>
+                        <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--accent-amber); font-weight: 700;">
+                            5 / 18 Tasks Complete (27.8%)
+                        </div>
+                    </div>
+                    <div style="width: 100%; height: 8px; background: rgba(255,255,255,0.06); border-radius: 4px; overflow: hidden;">
+                        <div style="width: 27.8%; height: 100%; background: var(--accent-amber);"></div>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <div class="mobile-scroll-hint">&larr; Swipe sideways to view full checklist columns &rarr;</div>
+                    <table class="data-tbl">
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>Task Description</th>
+                                <th>Timeline</th>
+                                <th>Owner</th>
+                                <th>Status</th>
+                                <th>Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-sky);">HR / Admin</span></td>
+                                <td>Countersigned offer letter on file</td>
+                                <td>T-15</td>
+                                <td>HR Ops</td>
+                                <td><span class="status-badge-custom badge-green">COMPLETED</span></td>
+                                <td>Stored in BambooHR</td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-sky);">HR / Admin</span></td>
+                                <td>Background verification complete (SpringVerify)</td>
+                                <td>T-10</td>
+                                <td>HR Ops</td>
+                                <td><span class="status-badge-custom badge-green">COMPLETED</span></td>
+                                <td>Clear report received 20-Oct</td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-sky);">HR / Admin</span></td>
+                                <td>Emergency contact &amp; bank details collected</td>
+                                <td>T-7</td>
+                                <td>HR Ops</td>
+                                <td><span class="status-badge-custom badge-green">COMPLETED</span></td>
+                                <td>Direct deposit routing confirmed</td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: #a855f7;">IT Provisioning</span></td>
+                                <td>MacBook Pro M3 provisioned via MDM (Kandji)</td>
+                                <td>T-10</td>
+                                <td>IT Ops</td>
+                                <td><span class="status-badge-custom badge-green">COMPLETED</span></td>
+                                <td>Standard frontend developer profile</td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: #a855f7;">IT Provisioning</span></td>
+                                <td>Hardware dispatched with tracking ID</td>
+                                <td>T-7</td>
+                                <td>IT Ops</td>
+                                <td><span class="status-badge-custom badge-green">COMPLETED</span></td>
+                                <td>Blue Dart AWB #8492019482 (ETA 28-Oct)</td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: #a855f7;">IT Provisioning</span></td>
+                                <td>Google Workspace &amp; 1Password accounts staged</td>
+                                <td>T-3</td>
+                                <td>IT Ops</td>
+                                <td><span class="status-badge-custom badge-amber">PENDING</span></td>
+                                <td>Scheduled for batch run on Friday</td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: #a855f7;">IT Provisioning</span></td>
+                                <td>GitHub organization invite &amp; team access staged</td>
+                                <td>T-2</td>
+                                <td>IT Ops</td>
+                                <td><span class="status-badge-custom badge-amber">PENDING</span></td>
+                                <td>Frontend team repo permissions mapped</td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-gold);">Manager Setup</span></td>
+                                <td>30-60-90 day onboarding roadmap finalized</td>
+                                <td>T-5</td>
+                                <td>Hiring Mgr (S. Rao)</td>
+                                <td><span class="status-badge-custom badge-amber">PENDING</span></td>
+                                <td>Review call with HR scheduled tomorrow</td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-gold);">Manager Setup</span></td>
+                                <td>Onboarding buddy assigned &amp; briefed</td>
+                                <td>T-5</td>
+                                <td>Hiring Mgr</td>
+                                <td><span class="status-badge-custom badge-green">COMPLETED</span></td>
+                                <td>Buddy: Arjun Verma (Tech Lead)</td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-emerald);">Day 1 Readiness</span></td>
+                                <td>Dual-clock welcome email sent (IST + UTC)</td>
+                                <td>T-1</td>
+                                <td>HR Ops</td>
+                                <td><span class="status-badge-custom badge-amber">SCHEDULED</span></td>
+                                <td>Draft prepared and queued</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 3: 4-Country Cohort & Escalation Ladder -->
+            <div id="tab-cohort" class="tab-content" role="tabpanel">
+                <div class="case-callout">
+                    <h4>⚠️ Live Case Incident &amp; SOP Resolution: Brazil Customs Clearance Delay</h4>
+                    <p><strong>Incident:</strong> Joiner Lucas Silva (Curitiba, Brazil) experienced an unexpected 9-day customs hold on his company-issued MacBook. The standard T-10 equipment dispatch SLA was insufficient for Brazilian import clearance regulations (Receita Federal).</p>
+                    <p><strong>Process Fix Implemented:</strong> Escalated hardware dispatch timeline from T-10 to <strong>T-15 for LATAM / Brazil</strong>, engaged local certified logistics partner (Mercado Envios Pro), and established pre-cleared courier routing to guarantee delivery before Day 1.</p>
+                </div>
+
+                <h4 style="color: var(--text-heading); margin-bottom: 12px; font-size: 1.05rem;">The 5-Step People Operations Escalation Ladder</h4>
+                <div class="ladder-grid">
+                    <div class="ladder-step">
+                        <div class="ladder-step-num">STAGE 1 &bull; T-10</div>
+                        <div class="ladder-step-title">Automated Reminder</div>
+                        <div class="ladder-step-desc">System ping to candidate &amp; hiring manager for pending documents.</div>
+                    </div>
+                    <div class="ladder-step">
+                        <div class="ladder-step-num">STAGE 2 &bull; T-7</div>
+                        <div class="ladder-step-title">Direct Coordinator Outreach</div>
+                        <div class="ladder-step-desc">Personal WhatsApp/Email from Nimish to resolve bottlenecks directly.</div>
+                    </div>
+                    <div class="ladder-step">
+                        <div class="ladder-step-num">STAGE 3 &bull; T-5</div>
+                        <div class="ladder-step-title">Hiring Manager Sync</div>
+                        <div class="ladder-step-desc">Joint review of equipment tracking, day-one roadmap, and system access.</div>
+                    </div>
+                    <div class="ladder-step">
+                        <div class="ladder-step-num">STAGE 4 &bull; T-3</div>
+                        <div class="ladder-step-title">People Ops Lead Alert</div>
+                        <div class="ladder-step-desc">Flag RAG amber/red risks to Head of People with fallback start date options.</div>
+                    </div>
+                    <div class="ladder-step">
+                        <div class="ladder-step-num">STAGE 5 &bull; T-1</div>
+                        <div class="ladder-step-title">Go / No-Go Executive Review</div>
+                        <div class="ladder-step-desc">Formal sign-off on Day 1 readiness across IT, Security, and Hiring team.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 4: SOP-PO-001 & Dual-Clock Welcome Email -->
+            <div id="tab-sop-email" class="tab-content" role="tabpanel">
+                <div style="margin-bottom: 20px;">
+                    <h4 style="color: var(--text-heading); margin-bottom: 6px;">SOP-PO-001: "One Deadline, Two Clocks" Standard</h4>
+                    <p style="color: var(--text-body); font-size: 0.9rem; margin: 0;">
+                        To prevent timezone confusion across distributed teams, every timeline is communicated simultaneously in candidate local time and company coordination time (UTC).
+                    </p>
+                </div>
+
+                <div class="email-mockup">
+                    <div class="email-header-row">
+                        <div><strong>From:</strong> People Operations &lt;people-ops@northwindlabs.com&gt;</div>
+                        <div><strong>To:</strong> Meera Nair &lt;meera.nair@email.com&gt;</div>
+                        <div><strong>Subject:</strong> Welcome to Northwind Labs! Day 1 Logistics &amp; Schedule</div>
+                    </div>
+                    <div class="email-body">
+                        Hi Meera,<br><br>
+                        We are thrilled to welcome you to Northwind Labs on <strong>Monday, November 3, 2026</strong>! As part of our distributed engineering team, here is everything you need for Day 1:<br><br>
+                        
+                        <strong>🕒 Your Day 1 Schedule (One Deadline, Two Clocks):</strong><br>
+                        &bull; <strong>10:00 AM IST (04:30 UTC):</strong> IT Setup &amp; Welcome Call with Nimish (People Ops)<br>
+                        &bull; <strong>11:30 AM IST (06:00 UTC):</strong> Welcome to Engineering with S. Rao (VP Engineering)<br>
+                        &bull; <strong>02:00 PM IST (08:30 UTC):</strong> Meet Your Buddy — 1:1 Coffee Chat with Arjun Verma<br>
+                        &bull; <strong>04:00 PM IST (10:30 UTC):</strong> Distributed Team All-Hands via Google Meet<br><br>
+
+                        <strong>💻 Hardware &amp; Security:</strong><br>
+                        Your MacBook Pro (Blue Dart #8492019482) is scheduled for delivery on October 28. Your 1Password invite will activate at 09:30 AM IST on Monday morning.<br><br>
+
+                        We can't wait to have you with us!<br><br>
+                        Warm regards,<br>
+                        <strong>Nimish Kalathil Unnikrishnan</strong><br>
+                        People Operations Coordinator &bull; Northwind Labs
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Core Working Principles -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">How I Think &amp; Work</span>
+                <h2 class="section-title">What Working With Me Feels Like</h2>
+            </div>
+
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <h3 class="principle-title"><span>1.</span> Candidate Experience as Brand Equity</h3>
+                    <p class="principle-body">
+                        A slow reply or messy interview invite hurts how people view the company. I treat every touchpoint—from the first outreach note to Day 30 of onboarding—as an opportunity to make the candidate feel respected, informed, and excited.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <h3 class="principle-title"><span>2.</span> Fixing Systems Instead of Repeating Work</h3>
+                    <p class="principle-body">
+                        If an onboarding step requires manual back-and-forth three times a week, I build a clear tracker, automate reminders, and coordinate IT setups early so nobody is left waiting on Day 1.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <h3 class="principle-title"><span>3.</span> Calm Under Pressure &amp; High Accountability</h3>
+                    <p class="principle-body">
+                        Whether managing 18 executive schedules simultaneously, dealing with last-minute panel reshuffles, or coordinating contractors, I keep a level head and communicate clearly before small problems grow.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <h3 class="principle-title"><span>4.</span> Self-Directed Execution</h3>
+                    <p class="principle-body">
+                        Having founded a firm and spent 5 years self-directing my study for the Civil Services, I know how to organize my own day, meet deadlines, and deliver without someone constantly monitoring me.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Professional Experience -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Work History</span>
+                <h2 class="section-title">Professional Experience &amp; Practical Wins</h2>
+            </div>
+
+            <div class="experience-stack">
+                <!-- LegalStanley -->
+                <div class="exp-box" style="border-left: 3px solid var(--accent-gold);">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role-title">Client Advisor</div>
+                            <div class="exp-organization">LegalStanley &bull; Ernakulam, Kochi, Keralam, India</div>
+                        </div>
+                        <span class="exp-badge-date" style="background: rgba(251, 191, 36, 0.15); color: var(--accent-gold); border: 1px solid rgba(251, 191, 36, 0.3);">Oct 2026 – Present</span>
+                    </div>
+                    <p class="exp-summary">
+                        Research and generate qualified business leads, plan client consultations across corporate legal, secretarial, and accounts domains, coordinate inter-departmental teams, manage invoicing pipelines, and oversee digital marketing and portal operations.
+                    </p>
+                    <ul class="exp-bullets">
+                        <li><strong>Lead generation &amp; ERP pipeline management:</strong> Research and qualify corporate prospects, log opportunities into the firm’s ERP portal, and maintain comprehensive call records post-consultation to ensure zero communication gaps.</li>
+                        <li><strong>Consultative client engagement &amp; team alignment:</strong> Plan tailored client approaches, assess complex business requirements, coordinate meetings with legal, secretarial, and accounts practice heads, and facilitate team discussions.</li>
+                        <li><strong>Proposals, estimates &amp; billing workflows:</strong> Draft and revise custom service estimates, quotes, and invoices; manage follow-ups on payment milestones, and execute seamless handoffs to the legal delivery teams.</li>
+                        <li><strong>Agency coordination &amp; social media leadership:</strong> Manage the firm’s multi-channel social media presence (LinkedIn, Facebook, Instagram, Twitter, YouTube, Google Profile); coordinate with external marketing agencies, design banners/posters, and script video and podcast episodes.</li>
+                    </ul>
+                </div>
+
+                <!-- Ardwell Advisory -->
+                <div class="exp-box" style="border-left: 3px solid var(--accent-amber);">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role-title">Independent Sales Representative (Contract) / Growth Advisor</div>
+                            <div class="exp-organization">Ardwell Advisory &bull; Remote</div>
+                        </div>
+                        <span class="exp-badge-date" style="background: rgba(245, 158, 11, 0.15); color: var(--accent-gold); border: 1px solid rgba(245, 158, 11, 0.3);">Sep 2026 – Present</span>
+                    </div>
+                    <p class="exp-summary">
+                        Partnering with an AI implementation advisory business to source enterprise prospects, qualify opportunities, and coordinate executive briefings using AI-assisted research and structured documentation.
+                    </p>
+                    <ul class="exp-bullets">
+                        <li><strong>AI-assisted intelligence &amp; qualification:</strong> Leverage generative AI research frameworks and structured prompt libraries to analyze enterprise accounts, pinpointing business requirements and qualifying high-intent advisory leads prior to outreach.</li>
+                        <li><strong>Structured operational documentation:</strong> Author standardized qualification briefs, research dossiers, and tracking pipelines—eliminating administrative friction in client-advisory handoffs.</li>
+                        <li><strong>Executive meeting coordination:</strong> Manage calendar scheduling, executive briefing notes, and follow-through cadence, ensuring seamless C-suite and partner interactions.</li>
+                    </ul>
+                </div>
+
+                <!-- Rays 3D -->
+                <div class="exp-box" style="border-left: 3px solid var(--accent-sky);">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role-title">Freelance Academy Director &bull; Launch &amp; Outreach Lead</div>
+                            <div class="exp-organization">Rays 3D (Stereoscopic 3D &amp; VFX Studio) &bull; Remote / Kerala, India</div>
+                        </div>
+                        <span class="exp-badge-date" style="background: rgba(56, 189, 248, 0.15); color: var(--accent-sky); border: 1px solid rgba(56, 189, 248, 0.3);">Jun 2026 – Aug 2026</span>
+                    </div>
+                    <p class="exp-summary">
+                        Spearheaded the 0-to-1 educational academy launch for Kerala's premier stereoscopic 3D studio (Emmy, Lumiere, and Guinness World Record credentials), building the entire student acquisition strategy and educational outreach from scratch.
+                    </p>
+                    <ul class="exp-bullets">
+                        <li><strong>13-Poster funnel strategy &amp; avatar segmentation:</strong> Authored the comprehensive launch blueprint categorizing 13 campaign assets across TOFU, MOFU, and BOFU stages, tailored to 4 psychological avatars: <em>The Herd-Follower</em> (challenging the default engineering/CA treadmill), <em>The Unheard Creative</em>, <em>The Underprepared Postgrad</em>, and <em>The Credibility-Seeker + Parents</em>.</li>
+                        <li><strong>Institutional outreach &amp; college partnerships:</strong> Independently led outreach and partnership coordination with engineering, arts, and media colleges across Kerala—managing demo bookings, campus sessions, and candidate follow-ups.</li>
+                        <li><strong>Campaign execution &amp; video production:</strong> Directed social campaign messaging, video reels (including the Hanu-Man 3D experience demo), and inquiry follow-ups, establishing a high-converting candidate pipeline for creative admissions.</li>
+                    </ul>
+                </div>
+
+                <!-- Shah Technical Consultants -->
+                <div class="exp-box">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role-title">HR &amp; People Operations Assistant</div>
+                            <div class="exp-organization">Shah Technical Consultants &bull; Mumbai, India</div>
+                        </div>
+                        <span class="exp-badge-date">Apr 2025 – Sep 2025</span>
+                    </div>
+                    <p class="exp-summary">
+                        Worked within a six-person HR team supporting approximately 600 employees across India, owning recruitment documentation, onboarding logistics, and employee administration across engineering departments.
+                    </p>
+                    <ul class="exp-bullets">
+                        <li><strong>Rebuilt the onboarding workflow (40% cycle time reduction):</strong> Standardized welcome communications, coordinated IT hardware provisioning 3 days before start dates, and introduced a centralized, color-coded tracker—cutting onboarding cycle time by ~40% across 50+ hires with zero data errors.</li>
+                        <li><strong>Sourced &amp; onboarded 60 engineering professionals:</strong> Personally sourced, screened, and onboarded close to 60 specialized technical candidates for national AMRUT infrastructure projects across India.</li>
+                        <li><strong>HRIS &amp; compliance records in Resumefox:</strong> Maintained employee documentation and records in Resumefox and PeopleHR, managing offer letters, employment contracts, background verification (BGV) records, and confidential personnel files.</li>
+                        <li><strong>Offboarding &amp; routine query resolution:</strong> Coordinated offboarding checklists, asset-return follow-ups, IT access-removal requests, exit documentation, and served as the trusted first-touch resolver for day-to-day employee queries.</li>
+                    </ul>
+                </div>
+
+                <!-- Ceomitra -->
+                <div class="exp-box">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role-title">HR Intern &bull; Talent Acquisition &amp; Executive Engagement</div>
+                            <div class="exp-organization">Ceomitra (Tata Industry Partner) &bull; Mumbai, India</div>
+                        </div>
+                        <span class="exp-badge-date">Sep 2024 – Mar 2025</span>
+                    </div>
+                    <p class="exp-summary">
+                        Led outreach and operational coordination for an executive leadership storytelling series, connecting with senior directors and C-level leaders.
+                    </p>
+                    <ul class="exp-bullets">
+                        <li><strong>Cold outreach that converted (29% conversion):</strong> Reached out to 62 C-suite and director-level leaders with personalized, researched notes—achieving 18 confirmed leaders (29% conversion rate) without spam templates.</li>
+                        <li><strong>100% interview execution:</strong> Handled technical setups, briefing packs, calendar coordination, and follow-ups across all 18 recorded executive sessions with zero cancellations or dropped calls.</li>
+                        <li><strong>Employer branding &amp; briefings:</strong> Represented the firm at monthly BNI networking sessions, refining our value proposition directly with business heads and authoring briefing notes for senior meetings.</li>
+                    </ul>
+                </div>
+
+                <!-- Krevatac Designs -->
+                <div class="exp-box">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role-title">Founder &amp; People Lead</div>
+                            <div class="exp-organization">Krevatac Designs &bull; Thrissur, India</div>
+                        </div>
+                        <span class="exp-badge-date">Jan 2015 – Jun 2019</span>
+                    </div>
+                    <p class="exp-summary">
+                        At age 24, I founded and ran my own civil design and branding consultancy, overseeing client pitches, project delivery, and hiring/managing operational teams.
+                    </p>
+                    <ul class="exp-bullets">
+                        <li><strong>Hiring &amp; contractor management:</strong> Built and managed a flexible bench of contractors, drafters, and site workers. Wrote project scopes, negotiated rates, and managed daily execution.</li>
+                        <li><strong>Client delivery:</strong> Managed projects end-to-end for private clients, government bodies, and corporate brands like Apollo, ESAF, and Dhathri.</li>
+                        <li><strong>Multi-party negotiation:</strong> Stepped in as sole mediator to resolve a deadlocked ₹5 Crore dispute between a commercial distillery and municipal authorities, securing an agreed path forward.</li>
+                        <li><strong>Creative &amp; architectural firsts:</strong> Designed and gained municipal permits for Kerala’s first documented cattle shed-to-home conversion (featured in <em>Builder+Designer Magazine, 2019</em>). Produced my own video CV back in 2018.</li>
+                    </ul>
+                </div>
+
+                <!-- Independent Study & Civil Services -->
+                <div class="exp-box">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role-title">Independent Study (Public Policy &amp; Governance) &bull; Medical Recovery</div>
+                            <div class="exp-organization">Civil Services Preparation (Trivandrum) &bull; Recovery (Mumbai)</div>
+                        </div>
+                        <span class="exp-badge-date">Jun 2019 – Jun 2024 &bull; 2025–2026</span>
+                    </div>
+                    <p class="exp-summary">
+                        Spent five years in rigorous self-directed study of economics, public policy, governance, and organizational systems while preparing for Civil Services, followed by full physical recovery from an injury.
+                    </p>
+                    <ul class="exp-bullets">
+                        <li><strong>Self-directed discipline (5 Years):</strong> Ran a self-managed curriculum for five years with zero external supervision—setting goals, tracking milestones, and iterating every cycle.</li>
+                        <li><strong>Systems understanding:</strong> Gained deep knowledge of governance, public administration, and statutory frameworks that maps directly onto organizational design, workforce planning, and HR compliance.</li>
+                        <li><strong>Medical recovery &amp; availability:</strong> Took medical leave between late 2025 and early 2026 to fully recover from a train accident in Mumbai. I am completely healed, in robust health, and available to start immediately within one week.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Hands-On Scenarios Solved -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Case Studies</span>
+                <h2 class="section-title">Real Situations &amp; How I Handled Them</h2>
+            </div>
+
+            <div class="cases-grid">
+                <div class="case-item">
+                    <div>
+                        <div class="case-tag">Onboarding &bull; Operations</div>
+                        <div class="case-title">Tackling First-Day Chaos for 50+ Joiners</div>
+                        <p class="case-text">
+                            New hires often faced delays getting IT equipment and felt overwhelmed by paperwork. I created automated welcome emails, set up an IT checklist 3 days ahead of start dates, and tracked everything in a simple color-coded sheet.
+                        </p>
+                    </div>
+                    <div class="case-win">
+                        <strong>Result:</strong>
+                        Onboarding turnaround cut by 40%, zero missing documents, and new joiners felt supported right from day one.
+                    </div>
+                </div>
+
+                <div class="case-item">
+                    <div>
+                        <div class="case-tag">Outreach &bull; Executive Trust</div>
+                        <div class="case-title">Engaging C-Level Leaders Without Templates</div>
+                        <p class="case-text">
+                            We needed 18 corporate directors and executives to agree to recorded video interviews. Instead of blasting generic spam, I researched each leader's background and wrote thoughtful, genuine 3-sentence notes.
+                        </p>
+                    </div>
+                    <div class="case-win">
+                        <strong>Result:</strong>
+                        18 out of 62 responded positively (29% conversion), and all 18 completed their recorded sessions with zero no-shows.
+                    </div>
+                </div>
+
+                <div class="case-item" style="border-color: rgba(56, 189, 248, 0.35);">
+                    <div>
+                        <div class="case-tag" style="color: var(--accent-sky);">0-to-1 Launch &bull; Student Acquisition</div>
+                        <div class="case-title">Architecting Rays 3D Academy Launch Funnel</div>
+                        <p class="case-text">
+                            Rays 3D (Emmy &amp; Lumiere-awarded stereo studio) needed to launch its training academy against Kerala's default engineering/CA treadmill. I mapped 13 campaign assets across TOFU, MOFU, and BOFU stages tailored to 4 psychological avatars (The Herd-Follower, The Unheard Creative, The Underprepared Postgrad, and Credibility-Seeker + Parents), and ran college outreach and 3D demo screenings.
+                        </p>
+                    </div>
+                    <div class="case-win">
+                        <strong>Result:</strong>
+                        Built an end-to-end recruitment pipeline, established campus relationships, and eliminated mixed messaging across ad creatives.
+                    </div>
+                </div>
+
+                <div class="case-item">
+                    <div>
+                        <div class="case-tag">Negotiation &bull; Alignment</div>
+                        <div class="case-title">Unblocking a ₹5 Crore Bureaucratic Deadlock</div>
+                        <p class="case-text">
+                            A commercial project was stalled due to conflicting requirements between a local distillery and the municipal corporation. I listened to both sides, mapped out compliance boundaries, and facilitated direct discussions.
+                        </p>
+                    </div>
+                    <div class="case-win">
+                        <strong>Result:</strong>
+                        Both parties agreed to terms and the project was unblocked without litigation.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Tools & Technical Stack -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Toolkit</span>
+                <h2 class="section-title">Tools &amp; Systems I Use</h2>
+            </div>
+
+            <div class="tools-grid">
+                <div class="tool-category">
+                    <h4>Client Advisory &amp; HR Operations</h4>
+                    <div class="pill-cloud">
+                        <span class="pill" style="border-color: rgba(245, 158, 11, 0.4); color: var(--accent-gold);">LegalStanley ERP</span>
+                        <span class="pill" style="border-color: rgba(245, 158, 11, 0.4); color: var(--accent-gold);">Resumefox (ATS)</span>
+                        <span class="pill">PeopleHR</span>
+                        <span class="pill">BambooHR (familiar)</span>
+                        <span class="pill">Invoicing &amp; Estimates</span>
+                        <span class="pill">Calendly</span>
+                        <span class="pill">Executive Scheduling</span>
+                        <span class="pill">Onboarding Logistics</span>
+                        <span class="pill">Offer Letters &amp; BGV</span>
+                        <span class="pill">LinkedIn Recruiter</span>
+                    </div>
+                </div>
+
+                <div class="tool-category">
+                    <h4>AI Fluency &amp; Automation</h4>
+                    <div class="pill-cloud">
+                        <span class="pill" style="border-color: rgba(16, 185, 129, 0.4); color: var(--accent-emerald);">IBM GenAI for HR</span>
+                        <span class="pill">AI-Assisted Research</span>
+                        <span class="pill">Claude &amp; ChatGPT</span>
+                        <span class="pill">Perplexity</span>
+                        <span class="pill">Prompt Frameworks</span>
+                        <span class="pill">Workflow SOPs</span>
+                        <span class="pill">Process Automation</span>
+                    </div>
+                </div>
+
+                <div class="tool-category">
+                    <h4>Collaboration, Media &amp; Marketing</h4>
+                    <div class="pill-cloud">
+                        <span class="pill">Google Workspace</span>
+                        <span class="pill">MS Excel &amp; Office</span>
+                        <span class="pill">Notion</span>
+                        <span class="pill">Slack &amp; Teams</span>
+                        <span class="pill">Trello</span>
+                        <span class="pill">Loom (Video SOPs)</span>
+                        <span class="pill">Canva &amp; Social Banners</span>
+                        <span class="pill">Social Media Management</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Education & Credentials -->
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Education</span>
+                <h2 class="section-title">Academic Credentials &amp; Certifications</h2>
+            </div>
+
+            <div class="edu-container">
+                <div class="edu-card" style="border-left: 3px solid var(--accent-emerald);">
+                    <div class="edu-degree">Generative AI for HR Professionals — IBM</div>
+                    <div class="edu-inst">IBM Professional Certification &bull; 2026</div>
+                    <p class="edu-detail">Practical application of generative AI in HR workflows, job description optimization, interview question drafting, onboarding communications, and talent intelligence.</p>
+                </div>
+
+                <div class="edu-card">
+                    <div class="edu-degree">Postgraduate Diploma in Human Resource &amp; Administration</div>
+                    <div class="edu-inst">Tata Institute of Social Sciences (TISS), Mumbai (2024 – 2025) &bull; EQF Level 7</div>
+                    <p class="edu-detail">Formal training in talent acquisition, labor laws, organizational behavior, and modern HR practices at India's benchmark institute for human resources.</p>
+                </div>
+
+                <div class="edu-card">
+                    <div class="edu-degree">Bachelor of Engineering (B.E.), Civil Engineering</div>
+                    <div class="edu-inst">Anna University, Chennai (2010 – 2014) &bull; EQF Level 6</div>
+                    <p class="edu-detail">Built my foundation in analytical thinking, structured problem-solving, and managing technical projects with tight cross-functional dependencies.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Public Portfolio & Verified Artifacts -->
+        <section id="artifacts">
+            <div class="section-header">
+                <span class="section-tag">Public Work &amp; Deliverables</span>
+                <h2 class="section-title">Verified Artifacts &amp; Profiles</h2>
+            </div>
+
+            <div class="artifacts-grid">
+                <a href="/Nimish-K-Unnikrishnan-Resume.pdf" download="Nimish-K-Unnikrishnan-Resume.pdf" target="_blank" class="artifact-card" style="border-color: rgba(245, 158, 11, 0.6); background: rgba(245, 158, 11, 0.05);">
+                    <div>
+                        <div class="artifact-type" style="color: var(--accent-gold);">ATS Resume (.pdf)</div>
+                        <div class="artifact-name">Executive Support &amp; People Ops Resume</div>
+                    </div>
+                    <div class="artifact-link" style="color: var(--accent-gold);">Download PDF (92 KB) &darr;</div>
+                </a>
+
+                <a href="/Rays_VFX_Poster_Categorisation_Strategy.docx" download="Rays_VFX_Poster_Categorisation_Strategy.docx" target="_blank" class="artifact-card" style="border-color: rgba(56, 189, 248, 0.45); background: rgba(56, 189, 248, 0.05);">
+                    <div>
+                        <div class="artifact-type" style="color: var(--accent-sky);">Strategy Document (.docx)</div>
+                        <div class="artifact-name">Rays 3D 13-Poster Funnel &amp; Avatar Matrix</div>
+                    </div>
+                    <div class="artifact-link" style="color: var(--accent-sky);">Download .docx (7.2 MB) &darr;</div>
+                </a>
+
+                <div class="artifact-card" style="border-color: rgba(56, 189, 248, 0.45); background: rgba(56, 189, 248, 0.05); cursor: pointer;" onclick="openRaysModal()">
+                    <div>
+                        <div class="artifact-type" style="color: var(--accent-sky);">Campaign Video (Instagram / Video Reel)</div>
+                        <div class="artifact-name">Rays 3D Academy Launch Reel</div>
+                    </div>
+                    <div style="display: flex; gap: 12px; align-items: center; margin-top: 10px; flex-wrap: wrap;">
+                        <span class="artifact-link" style="color: var(--accent-sky); font-weight: 600;">▶ Play Video</span>
+                        <a href="https://www.instagram.com/reel/DZz2o-UJ_DY/?utm_source=ig_web_button_share_sheet&cplk=MzRlODBiNWFlZA==" target="_blank" onclick="event.stopPropagation();" style="color: var(--text-muted); font-size: 0.8rem; text-decoration: underline;">Open Instagram &nearr;</a>
+                    </div>
+                </div>
+
+                <a href="/People-Operations-Sample-Pack-Fictional-Data.docx" download="People-Operations-Sample-Pack-Fictional-Data.docx" target="_blank" class="artifact-card">
+                    <div>
+                        <div class="artifact-type">SOP Document (.docx)</div>
+                        <div class="artifact-name">Northwind People Ops SOP Pack</div>
+                    </div>
+                    <div class="artifact-link">Download .docx (11 KB) &darr;</div>
+                </a>
+
+                <a href="/Northwind_Joiner_Leaver_Tracker.xlsx" download="Northwind_Joiner_Leaver_Tracker.xlsx" target="_blank" class="artifact-card">
+                    <div>
+                        <div class="artifact-type">Spreadsheet Model (.xlsx)</div>
+                        <div class="artifact-name">Joiner / Leaver Tracker Workbook</div>
+                    </div>
+                    <div class="artifact-link">Download .xlsx (14 KB) &darr;</div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/nimishunnikrishnan/" target="_blank" class="artifact-card">
+                    <div>
+                        <div class="artifact-type">LinkedIn</div>
+                        <div class="artifact-name">Connect on LinkedIn</div>
+                    </div>
+                    <div class="artifact-link">linkedin.com/in/nimishunnikrishnan &rarr;</div>
+                </a>
+
+                <a href="https://youtube.com/shorts/XPBhHJYZe7s" target="_blank" class="artifact-card">
+                    <div>
+                        <div class="artifact-type">Video Intro</div>
+                        <div class="artifact-name">Watch My Cover Video</div>
+                    </div>
+                    <div class="artifact-link">youtube.com/shorts/XPBhHJYZe7s &rarr;</div>
+                </a>
+
+                <a href="https://www.behance.net/nimku" target="_blank" class="artifact-card">
+                    <div>
+                        <div class="artifact-type">Design Portfolio</div>
+                        <div class="artifact-name">Behance Portfolio</div>
+                    </div>
+                    <div class="artifact-link">behance.net/nimku &rarr;</div>
+                </a>
+
+                <a href="https://medium.com/@nimishunnikrishnan" target="_blank" class="artifact-card">
+                    <div>
+                        <div class="artifact-type">Writing &amp; Thought Leadership</div>
+                        <div class="artifact-name">Medium Articles</div>
+                    </div>
+                    <div class="artifact-link">medium.com/@nimishunnikrishnan &rarr;</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Section 8: Direct Contact CTA -->
+        <section class="cta-section">
+            <h2 class="cta-title">Let's Build Something Dependable</h2>
+            <p class="cta-desc">
+                Available immediately for Executive Support, Client Advisory, and People Operations roles. Based in <strong>Kochi, Keralam, India</strong>; open to full-time remote deployment across Global, GST, and US time zones.
+            </p>
+            <div class="cta-buttons">
+                <a href="mailto:krishnannimish@gmail.com" class="btn btn-primary" style="padding: 12px 24px; font-size: 0.95rem;">
+                    ✉️ Email: krishnannimish@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/nimishunnikrishnan/" target="_blank" class="btn btn-secondary" style="padding: 12px 24px; font-size: 0.95rem;">
+                    💼 LinkedIn: /in/nimishunnikrishnan
+                </a>
+                <a href="tel:+917559055975" class="btn btn-secondary" style="padding: 12px 20px;">
+                    📞 Call / WhatsApp: +91-7559055975
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>Nimish Kalathil Unnikrishnan &bull; krishnannimish@gmail.com &bull; Ready to join immediately (Remote / Relocation)</p>
+        </footer>
+    </div>
+
+<script src="https://cdn.raccoonai.tech/packages/branding-badge.js?v=7" defer></script>
+    <script>
+        function switchOpsTab(tabId, btn) {
+            document.querySelectorAll('.tab-content').forEach(function(el) {
+                el.classList.remove('active');
+            });
+            document.querySelectorAll('.ops-tab-btn').forEach(function(el) {
+                el.classList.remove('active');
+                el.setAttribute('aria-selected', 'false');
+            });
+            var target = document.getElementById(tabId);
+            if (target) {
+                target.classList.add('active');
+            }
+            if (btn) {
+                btn.classList.add('active');
+                btn.setAttribute('aria-selected', 'true');
+            }
+        }
+
+        function filterTrackerRows(filterType, btn) {
+            document.querySelectorAll('.filter-pill').forEach(function(el) {
+                el.classList.remove('active');
+            });
+            if (btn) {
+                btn.classList.add('active');
+            }
+            var rows = document.querySelectorAll('#tracker-body tr');
+            rows.forEach(function(row) {
+                var type = row.getAttribute('data-type');
+                var rag = row.getAttribute('data-rag');
+                var due = row.getAttribute('data-due');
+                if (filterType === 'all') {
+                    row.style.display = '';
+                } else if (filterType === 'attention') {
+                    row.style.display = (rag === 'red') ? '' : 'none';
+                } else if (filterType === 'due') {
+                    row.style.display = (due === 'due') ? '' : 'none';
+                } else if (filterType === 'joiner') {
+                    row.style.display = (type === 'joiner') ? '' : 'none';
+                } else if (filterType === 'leaver') {
+                    row.style.display = (type === 'leaver') ? '' : 'none';
+                }
+            });
+        }
+    </script>
+
+    <!-- Rays 3D Video Modal -->
+    <div id="raysModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:9999; justify-content:center; align-items:center; backdrop-filter:blur(6px);">
+        <div style="position:relative; width:90%; max-width:440px; background:var(--bg-surface); border:1px solid rgba(56,189,248,0.4); border-radius:16px; padding:20px; box-shadow:0 25px 50px -12px rgba(0,0,0,0.7);">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                <h3 style="font-size:1.05rem; color:var(--text-heading); font-weight:700;">Rays 3D Academy Launch Reel</h3>
+                <button onclick="closeRaysModal()" style="background:none; border:none; color:var(--text-muted); font-size:1.5rem; cursor:pointer; line-height:1;">&times;</button>
+            </div>
+            <div style="border-radius:10px; overflow:hidden; background:#000; aspect-ratio:9/16; max-height:65vh; display:flex; justify-content:center;">
+                <video id="raysVideo" controls playsinline style="width:100%; height:100%; object-fit:contain;">
+                    <source src="/rays3d-academy-campaign.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px; font-size:0.85rem;">
+                <span style="color:var(--text-muted);">Free 3D Demo Experience Reel</span>
+                <a href="https://www.instagram.com/reel/DZz2o-UJ_DY/?utm_source=ig_web_button_share_sheet&cplk=MzRlODBiNWFlZA==" target="_blank" style="color:var(--accent-sky); text-decoration:none; font-weight:600;">Open on Instagram &nearr;</a>
+            </div>
+        </div>
+    </div>
+    <script>
+        function openRaysModal() {
+            var m = document.getElementById('raysModal');
+            var v = document.getElementById('raysVideo');
+            if (m) m.style.display = 'flex';
+            if (v) v.play();
+        }
+        function closeRaysModal() {
+            var m = document.getElementById('raysModal');
+            var v = document.getElementById('raysVideo');
+            if (v) v.pause();
+            if (m) m.style.display = 'none';
+        }
+        window.addEventListener('click', function(e) {
+            var m = document.getElementById('raysModal');
+            if (e.target === m) {
+                closeRaysModal();
+            }
+        });
+    </script>
+<script src="https://cdn.raccoonai.tech/packages/branding-badge.js?v=7" defer></script></body>
+
+</html>
